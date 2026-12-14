@@ -88,10 +88,10 @@
       "content": "<h2>Optiqom</h2><p>We imaged several satellites this tenure and successfully tested our streak-detection algorithm using the actual camera system. We have also characterized the mount errors and are now ready to begin active satellite tracking.</p><p>In parallel, we developed a Kalman-filter-based tracking system using TLE data alone, achieving errors as low as a few kilometres and pushing the accuracy close to the limits of the available data.</p><p>Our next step is to combine optical feedback from the camera with TLE-based predictions using a Kalman filter, enabling more accurate and robust real-time satellite tracking.</p><p>Additionally, this tenure, we plan to implement a Weak Coherent Pulse (WCP)-based Quantum Key Distribution (QKD) system, further expanding our work into experimental quantum communication.</p>",
       "team": {
         "leads": [
-          { "name": "Ananya Desle" }
+          { "name": "Ananya Desle", "image": "/assets/images/projects/2026/optiqomm/andy.jpeg" }
         ],
         "members": [
-          { "name": "Anoop Haridoss", "image": "/assets/images/projects/2026/optiqomm/andy.jpeg" },
+          { "name": "Anoop Haridoss" },
           { "name": "Ranesh Mohan", "image": "/assets/images/projects/2026/optiqomm/ranesh.jpeg" },
           { "name": "Arjuna Sanjiv Lochan" },
           { "name": "Anushri Mukund" },
@@ -156,7 +156,7 @@
           { "name": "Nantha Kumaran", "image": "/assets/images/projects/2026/ferrostats/nantha.jpeg" }
         ],
         "members": [
-          { "name": "Abhishekapriyan", "image": "/assets/images/projects/2026/ferrostats/Abhishek.jpg" }
+          { "name": "Abishekapriyan", "image": "/assets/images/projects/2026/ferrostats/Abhishek.jpg" }
         ]
       }
     },

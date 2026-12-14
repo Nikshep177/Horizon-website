@@ -5,8 +5,6 @@ import QiskitIntro from '../components/qiskit/QiskitIntro';
 import QiskitCalendar from '../components/qiskit/QiskitCalendar';
 import QiskitLeaderboard from '../components/qiskit/QiskitLeaderboard';
 import QiskitMaterials from '../components/qiskit/QiskitMaterials';
-import QiskitExercises from '../components/qiskit/QiskitExercises';
-import QiskitHackathon from '../components/qiskit/QiskitHackathon';
 import QiskitSpeakers from '../components/qiskit/QiskitSpeakers';
 import '../styles/qiskit.css';
 
@@ -18,8 +16,6 @@ export default function Qiskit() {
     { id: 'calendar', label: 'Session Calendar' },
     { id: 'leaderboard', label: 'Leaderboard' },
     { id: 'materials', label: 'Materials & Lectures' },
-    { id: 'exercises', label: 'Coding Exercises' },
-    { id: 'hackathon', label: 'Hackathon' },
     { id: 'speakers', label: 'Speakers & Organizers' },
   ];
 
@@ -63,8 +59,6 @@ export default function Qiskit() {
           {activeTab === 'calendar' && <QiskitCalendar />}
           {activeTab === 'leaderboard' && <QiskitLeaderboard />}
           {activeTab === 'materials' && <QiskitMaterials />}
-          {activeTab === 'exercises' && <QiskitExercises />}
-          {activeTab === 'hackathon' && <QiskitHackathon />}
           {activeTab === 'speakers' && <QiskitSpeakers />}
         </main>
       </div>

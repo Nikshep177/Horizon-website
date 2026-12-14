@@ -31,7 +31,7 @@ export default function Projects() {
     ? yearParam
     : (stateTenure && tenures.includes(stateTenure))
       ? stateTenure
-      : tenures[0]
+      : tenures[1]
 
   if (invalidTenure) {
     return (
